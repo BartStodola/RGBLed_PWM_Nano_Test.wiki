@@ -6,3 +6,4 @@ Demonstrate s simple linear fading alg. from **black --> yellow --> red --> blac
 [[images/Nano Pinout.png]]
 
 ### Current sample sketch
+[[images/RGB Led basic setup.jpg]]
